@@ -1,0 +1,11 @@
+{
+  "name": "pbritodev-kits",
+  "owner": { "name": "pbritodev" },
+  "plugins": [
+    {
+      "name": "web-kit",
+      "source": "./",
+      "description": "Kit de agentes para sites React/Next.js com padrão de excelência."
+    }
+  ]
+}

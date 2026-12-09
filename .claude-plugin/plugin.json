@@ -1,0 +1,7 @@
+{
+  "name": "web-kit",
+  "version": "0.1.0",
+  "description": "Kit de agentes para desenvolvimento de sites React/Next.js com padrão de excelência: skills, subagentes revisores, verificação visual com Playwright e hooks de qualidade.",
+  "author": { "name": "pbritodev" },
+  "keywords": ["nextjs", "react", "frontend", "web", "qualidade"]
+}
